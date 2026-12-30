@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  📍 Aracruz, ES, Brazil (UTC−3) &nbsp;·&nbsp; 🌎 Remote (Americas / EU) &nbsp;·&nbsp; 🇮🇹 Italian citizen — EU work authorization
+  📍 Saquarema, RJ, Brazil (UTC−3) &nbsp;·&nbsp; 🌎 Remote (Americas / EU) &nbsp;·&nbsp; 🇮🇹 Italian citizen — EU work authorization
 </p>
 
 <p align="center">
